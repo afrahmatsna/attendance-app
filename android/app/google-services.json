@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "920031772137",
+    "project_id": "attendace-app-1",
+    "storage_bucket": "attendace-app-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920031772137:android:2087d4f065e248d2c45f78",
+        "android_client_info": {
+          "package_name": "com.example.faci_tend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPcpVcrq0-KOIZb3_2FUNBSM2ofZn88o0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

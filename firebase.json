@@ -1,0 +1,41 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "attendace-app-1",
+          "appId": "1:920031772137:android:2087d4f065e248d2c45f78",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "attendace-app-1",
+          "appId": "1:920031772137:ios:77ce68dc45744918c45f78",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "attendace-app-1",
+          "appId": "1:920031772137:ios:77ce68dc45744918c45f78",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "attendace-app-1",
+          "configurations": {
+            "android": "1:920031772137:android:2087d4f065e248d2c45f78",
+            "ios": "1:920031772137:ios:77ce68dc45744918c45f78",
+            "macos": "1:920031772137:ios:77ce68dc45744918c45f78",
+            "web": "1:920031772137:web:be4640e151728d97c45f78",
+            "windows": "1:920031772137:web:2bec5636ea14e347c45f78"
+          }
+        }
+      }
+    }
+  }
+}
